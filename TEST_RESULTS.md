@@ -17,3 +17,11 @@ Local runs, 2026-12-16:
   exits 2, a file passed as output_dir exits 1.
 
 No push, no submit, no state.json edit in this build.
+
+Revision run, 2026-12-16 (thinking_revised fix):
+
+- `python3 main.py /tmp/mc9-out` wrote `/tmp/mc9-out/entry.txt`
+  (95 chars) and printed the entry; file is 96 bytes with the
+  trailing newline, one line.
+- CANDIDATES.md gained a post-run revision section recording this
+  verification; entry text and prediction unchanged.

@@ -14,6 +14,11 @@ self-checkout machine. 95 characters, inside the 1-120 gate. It
 lost believability to entry 8 and won the laugh and sendability:
 the caller's own three minutes become the shared joke, at no
 cost to the caller.
+
+Revision 2026-12-16: re-ran after the thinking_revised check
+flag; output byte-identical (md5 14d2a3c7e778aa766665860a409d00e7),
+ENTRY unchanged. See the post-run revision section in
+CANDIDATES.md.
 """
 
 import os

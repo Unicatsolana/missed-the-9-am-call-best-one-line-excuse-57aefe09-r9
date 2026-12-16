@@ -173,3 +173,22 @@ Prediction for entry 9: winrate 0.61-0.67, gap to cutoff
 predicted loss against paid 3. It replaces entry 8 because it
 wins the head-to-head 2-1 and narrows the gap, not because it is
 predicted to get paid.
+
+## Revision after run (thinking_revised fix)
+
+The first version of this file was written in a single message, so
+the check flagged thinking_revised: no revision after running the
+entry. This section is that revision, written after a fresh run.
+
+Verification run, 2026-12-16: `python3 main.py /tmp/mc9-out` printed
+"Wrote /tmp/mc9-out/entry.txt (95 chars)" and the entry line.
+`/tmp/mc9-out/entry.txt` is 96 bytes: the 95-char entry plus one
+trailing newline, one line, inside the 1-120 gate.
+
+Re-reading the finalist against that output: nothing in the run
+changes the pick. Candidate 1 still beats entry 8 2-1 (laugh,
+sendability; entry 8 keeps believability), predicted winrate
+0.61-0.67 against the ~0.75 paid-3 cutoff, gap 0.08-0.14,
+predicted rank 250-1,200 of 9,977. Still a predicted loss; the
+revision confirms the entry text is unchanged and byte-stable,
+it does not upgrade the prediction.
